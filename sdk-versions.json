@@ -51,5 +51,71 @@
         "description": "Minimal setup for experienced developers who prefer to build from scratch"
       }
     ]
+  },
+  "foundry-platform": {
+    "name": "Palantir Foundry Platform SDK",
+    "description": "Data extraction, ontology access, and pipeline automation for Palantir Foundry",
+    "versions": [
+      {
+        "version": "1.0.0",
+        "label": "1.0.0 (Latest)",
+        "container": "ghcr.io/iotactical/dbsdk-foundry-platform:1.0.0",
+        "python_version": "3.11",
+        "sdk_version": "latest",
+        "is_latest": true,
+        "release_notes": "Initial release with Foundry API v2 support, OAuth2 authentication, and data extraction capabilities"
+      }
+    ],
+    "templates": [
+      {
+        "id": "basic",
+        "name": "Data Extraction",
+        "description": "Simple Foundry dataset extraction with basic ETL pipeline"
+      },
+      {
+        "id": "advanced",
+        "name": "ETL Pipeline",
+        "description": "Full transformation pipeline with testing, CI/CD, and quality tools"
+      },
+      {
+        "id": "custom",
+        "name": "API Integration",
+        "description": "Minimal setup for custom Foundry API development"
+      }
+    ]
+  },
+  "drone-swarm": {
+    "name": "Drone Swarm Orchestration SDK",
+    "description": "Multi-UAV coordination, formation flight, and autonomous swarm operations",
+    "versions": [
+      {
+        "version": "1.0.0",
+        "label": "1.0.0 (PX4 1.16 + ROS2 Humble)",
+        "container": "ghcr.io/iotactical/dbsdk-drone-swarm:1.0.0",
+        "python_version": "3.11",
+        "ros_distro": "humble",
+        "px4_version": "1.16",
+        "gazebo_version": "classic",
+        "is_latest": true,
+        "release_notes": "MAVSDK-based swarm with Gazebo SITL simulation, PX4 Autopilot, and ROS2swarm patterns"
+      }
+    ],
+    "templates": [
+      {
+        "id": "basic",
+        "name": "4-Drone Formation",
+        "description": "Basic 4-drone swarm simulation with formation flight examples"
+      },
+      {
+        "id": "advanced",
+        "name": "Autonomous Swarm",
+        "description": "Advanced swarm with leader-follower, failover, and custom behaviors"
+      },
+      {
+        "id": "custom",
+        "name": "Mission-Specific",
+        "description": "Custom swarm development for specialized defense missions"
+      }
+    ]
   }
 }
